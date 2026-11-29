@@ -74,7 +74,7 @@ RezultErrorADC ADC_MspInit(ADC_Structure* adc)
     }
 
   /* ADC прерывания */
-  NVIC_SetPriority(ADC_IRQn, 15);
+  NVIC_SetPriority(ADC_IRQn, 1);
   NVIC_EnableIRQ(ADC_IRQn);
 
   return tmp_rezult;
@@ -288,7 +288,7 @@ void ADC_IRQHandler(void)
     {
 				Disable_BIT(adc.Instance->SR,ADC_SR_EOC);
 				
-        adcVoltage = adcData * 3.0 / 4095;
+        adcVoltage = adcData * 3.3 / 4095;
 				Start_Event_ADC(adcData,adcVoltage);
 				Disable_ADC();
     }

@@ -12,6 +12,7 @@ namespace Tester_ver1_WinProg
         HandlerCOM handlerCOM;
 
         /*кнопки*/
+        /*Настройки порта*/
         public ICommand RefreshBtnClick { get; set; }
         private bool _refreshBtnIsEnable;
         public bool RefreshBtnIsEnable
@@ -73,6 +74,7 @@ namespace Tester_ver1_WinProg
             }
         }
 
+        /*Команды на плату РЕЛЕ*/
         public ICommand ReleONBtnClick { get; set; }
         private bool _releONBtnIsEnable;
         public bool ReleONBtnIsEnable
@@ -97,7 +99,172 @@ namespace Tester_ver1_WinProg
                 OnPropertyChanged();
             }
         }
-        
+        /*Команды на плату читать ADC*/
+        public ICommand ADCReadBtnClick { get; set; }
+        private bool _ADCReadBtnIsEnable;
+        public bool ADCReadBtnIsEnable
+        {
+            get => _ADCReadBtnIsEnable;
+            set
+            {
+                if (_ADCReadBtnIsEnable == value) return;
+                _ADCReadBtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+        /*Команды на плату канал 1*/
+        public ICommand AdgIn1ONBtnClick { get; set; }
+        private bool _adgIn1ONBtnIsEnable;
+        public bool AdgIn1ONBtnIsEnable
+        {
+            get => _adgIn1ONBtnIsEnable;
+            set
+            {
+                if (_adgIn1ONBtnIsEnable == value) return;
+                _adgIn1ONBtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+        public ICommand AdgIn1OFFBtnClick { get; set; }
+        private bool _adgIn1OFFBtnIsEnable;
+        public bool AdgIn1OFFBtnIsEnable
+        {
+            get => _adgIn1OFFBtnIsEnable;
+            set
+            {
+                if (_adgIn1OFFBtnIsEnable == value) return;
+                _adgIn1OFFBtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+
+        public ICommand AdgS1ONBtnClick { get; set; }
+        private bool _adgS1ONBtnIsEnable;
+        public bool AdgS1ONBtnIsEnable
+        {
+            get => _adgS1ONBtnIsEnable;
+            set
+            {
+                if (_adgS1ONBtnIsEnable == value) return;
+                _adgS1ONBtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+        public ICommand AdgS1OFFBtnClick { get; set; }
+        private bool _adgS1OFFBtnIsEnable;
+        public bool AdgS1OFFBtnIsEnable
+        {
+            get => _adgS1OFFBtnIsEnable;
+            set
+            {
+                if (_adgS1OFFBtnIsEnable == value) return;
+                _adgS1OFFBtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+
+        /*Команды на плату канал 2*/
+        public ICommand AdgIn2ONBtnClick { get; set; }
+        private bool _adgIn2ONBtnIsEnable;
+        public bool AdgIn2ONBtnIsEnable
+        {
+            get => _adgIn2ONBtnIsEnable;
+            set
+            {
+                if (_adgIn2ONBtnIsEnable == value) return;
+                _adgIn2ONBtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+        public ICommand AdgS2ONBtnClick { get; set; }
+        private bool _adgS2ONBtnIsEnable;
+        public bool AdgS2ONBtnIsEnable
+        {
+            get => _adgS2ONBtnIsEnable;
+            set
+            {
+                if (_adgS2ONBtnIsEnable == value) return;
+                _adgS2ONBtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+        public ICommand AdgIn2OFFBtnClick { get; set; }
+        private bool _adgIn2OFFBtnIsEnable;
+        public bool AdgIn2OFFBtnIsEnable
+        {
+            get => _adgIn2OFFBtnIsEnable;
+            set
+            {
+                if (_adgIn2OFFBtnIsEnable == value) return;
+                _adgIn2OFFBtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+        public ICommand AdgS2OFFBtnClick { get; set; }
+        private bool _adgS2OFFBtnIsEnable;
+        public bool AdgS2OFFBtnIsEnable
+        {
+            get => _adgS2OFFBtnIsEnable;
+            set
+            {
+                if (_adgS2OFFBtnIsEnable == value) return;
+                _adgS2OFFBtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+
+
+
+        public ICommand AdgIn3BtnClick { get; set; }
+        private bool _adgIn3BtnIsEnable;
+        public bool AdgIn3BtnIsEnable
+        {
+            get => _adgIn3BtnIsEnable;
+            set
+            {
+                if (_adgIn3BtnIsEnable == value) return;
+                _adgIn3BtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+        public ICommand AdgS3BtnClick { get; set; }
+        private bool _adgS3BtnIsEnable;
+        public bool AdgS3BtnIsEnable
+        {
+            get => _adgS3BtnIsEnable;
+            set
+            {
+                if (_adgS3BtnIsEnable == value) return;
+                _adgS3BtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+
+        public ICommand AdgIn4BtnClick { get; set; }
+        private bool _adgIn4BtnIsEnable;
+        public bool AdgIn4BtnIsEnable
+        {
+            get => _adgIn4BtnIsEnable;
+            set
+            {
+                if (_adgIn4BtnIsEnable == value) return;
+                _adgIn4BtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+        public ICommand AdgS4BtnClick { get; set; }
+        private bool _adgS4BtnIsEnable;
+        public bool AdgS4BtnIsEnable
+        {
+            get => _adgS4BtnIsEnable;
+            set
+            {
+                if (_adgS4BtnIsEnable == value) return;
+                _adgS4BtnIsEnable = value;
+                OnPropertyChanged();
+            }
+        }
+
         /*чеки*/
         private bool _rtsCheckClick;//
         public bool RtsCheckClick
@@ -264,9 +431,27 @@ namespace Tester_ver1_WinProg
             ReleONBtnClick = new RelayCommand(OnReleONBtnClick, CanReleONBtnClick);
             ReleOFFBtnClick = new RelayCommand(OnReleOFFBtnClick, CanReleOFFBtnClick);
 
+            ADCReadBtnClick = new RelayCommand(OnADCReadBtnClick, CanADCReadBtnClick);
+
+            AdgIn1ONBtnClick = new RelayCommand(OnAdgIn1ONBtnClick, CanAdgIn1ONBtnClick);
+            AdgS1ONBtnClick = new RelayCommand(OnAdgS1ONBtnClick, CanAdgS1ONBtnClick);
+            AdgIn1OFFBtnClick = new RelayCommand(OnAdgIn1OFFBtnClick, CanAdgIn1OFFBtnClick);
+            AdgS1OFFBtnClick = new RelayCommand(OnAdgS1OFFBtnClick, CanAdgS1OFFBtnClick);
+
+            AdgIn2ONBtnClick = new RelayCommand(OnAdgIn2ONBtnClick, CanAdgIn2ONBtnClick);
+            AdgS2ONBtnClick = new RelayCommand(OnAdgS2ONBtnClick, CanAdgS2ONBtnClick);
+            AdgIn2OFFBtnClick = new RelayCommand(OnAdgIn2OFFBtnClick, CanAdgIn2OFFBtnClick);
+            AdgS2OFFBtnClick = new RelayCommand(OnAdgS2OFFBtnClick, CanAdgS2OFFBtnClick);
+
+            AdgIn3BtnClick = new RelayCommand(OnAdgIn3BtnClick, CanAdgIn3BtnClick);
+            AdgS3BtnClick = new RelayCommand(OnAdgS3BtnClick, CanAdgS3BtnClick);
+
+            AdgIn4BtnClick = new RelayCommand(OnAdgIn4BtnClick, CanAdgIn4BtnClick);
+            AdgS4BtnClick = new RelayCommand(OnAdgS4BtnClick, CanAdgS4BtnClick);
+
         }
 
-        /*обработка кнопок*/
+        /*обработка кнопок РЕЛЕ*/
         public void OnReleONBtnClick(object parameter)
         {
             handlerCOM.BtnComandClick(handlerCOM.comandONRELE);
@@ -281,6 +466,124 @@ namespace Tester_ver1_WinProg
             handlerCOM.BtnComandClick(handlerCOM.comandOFFRELE);
         }
         private bool CanReleOFFBtnClick(object parameter)
+        {
+            return true;
+        }
+        /*Команды на плату читать ADC*/
+        public void OnADCReadBtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandADCRead);
+        }
+        private bool CanADCReadBtnClick(object parameter)
+        {
+            return true;
+        }
+        /*обработка кнопок канал 1*/
+        public void OnAdgIn1ONBtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgIn1ON);
+        }
+        private bool CanAdgIn1ONBtnClick(object parameter)
+        {
+            return true;
+        }
+        public void OnAdgS1ONBtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgS1ON);
+        }
+        private bool CanAdgS1ONBtnClick(object parameter)
+        {
+            return true;
+        }
+        //
+        public void OnAdgIn1OFFBtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgIn1OFF);
+        }
+        private bool CanAdgIn1OFFBtnClick(object parameter)
+        {
+            return true;
+        }
+        public void OnAdgS1OFFBtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgS1OFF);
+        }
+        private bool CanAdgS1OFFBtnClick(object parameter)
+        {
+            return true;
+        }
+
+        /*обработка кнопок канал 2*/
+        public void OnAdgIn2ONBtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgIn2ON);
+        }
+        private bool CanAdgIn2ONBtnClick(object parameter)
+        {
+            return true;
+        }
+        public void OnAdgS2ONBtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgS2ON);
+        }
+        private bool CanAdgS2ONBtnClick(object parameter)
+        {
+            return true;
+        }
+        //
+        public void OnAdgIn2OFFBtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgIn2OFF);
+        }
+        private bool CanAdgIn2OFFBtnClick(object parameter)
+        {
+            return true;
+        }
+        public void OnAdgS2OFFBtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgS2OFF);
+        }
+        private bool CanAdgS2OFFBtnClick(object parameter)
+        {
+            return true;
+        }
+
+
+
+
+
+
+
+
+        private bool CanAdgIn3BtnClick(object parameter)
+        {
+            return true;
+        }
+        public void OnAdgIn3BtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgIn3);
+        }
+        public void OnAdgS3BtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgS3);
+        }
+        private bool CanAdgS3BtnClick(object parameter)
+        {
+            return true;
+        }
+        public void OnAdgIn4BtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgIn4);
+        }
+        private bool CanAdgIn4BtnClick(object parameter)
+        {
+            return true;
+        }
+        public void OnAdgS4BtnClick(object parameter)
+        {
+            handlerCOM.BtnComandClick(handlerCOM.comandAdgS4);
+        }
+        private bool CanAdgS4BtnClick(object parameter)
         {
             return true;
         }

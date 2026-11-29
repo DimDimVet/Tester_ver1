@@ -6,6 +6,20 @@ uint8_t count_size_buf;
 char btn_ON_RELE[SIZE_BUFF_USB] = BTN_ON_RELE_FLAG_USB;
 char btn_OFF_RELE[SIZE_BUFF_USB] = BTN_OFF_RELE_FLAG_USB;
 
+char btn_ADC_READ[SIZE_BUFF_USB] = BTN_ADC_READ_FLAG_USB;
+
+char btn_ADG_IN1_ON[SIZE_BUFF_USB] = BTN_ADG_IN1_ON_FLAG_USB;
+char btn_ADG_S1_ON[SIZE_BUFF_USB] = BTN_ADG_S1_ON_FLAG_USB;
+char btn_ADG_IN1_OFF[SIZE_BUFF_USB] = BTN_ADG_IN1_OFF_FLAG_USB;
+char btn_ADG_S1_OFF[SIZE_BUFF_USB] = BTN_ADG_S1_OFF_FLAG_USB;
+
+char btn_ADG_IN2[SIZE_BUFF_USB] = BTN_ADG_IN2_FLAG_USB;
+char btn_ADG_S2[SIZE_BUFF_USB] = BTN_ADG_S2_FLAG_USB;
+char btn_ADG_IN3[SIZE_BUFF_USB] = BTN_ADG_IN3_FLAG_USB;
+char btn_ADG_S3[SIZE_BUFF_USB] = BTN_ADG_S3_FLAG_USB;
+char btn_ADG_IN4[SIZE_BUFF_USB] = BTN_ADG_IN4_FLAG_USB;
+char btn_ADG_S4[SIZE_BUFF_USB] = BTN_ADG_S4_FLAG_USB;
+
 /*-----------------------------------------------------------------------------------------------*/
 
 /*Настройки портов*/
@@ -14,19 +28,42 @@ char btn_OFF_RELE[SIZE_BUFF_USB] = BTN_OFF_RELE_FLAG_USB;
 	
 	GPIO_Structure RELE_ON = {.GPIOx = GPIOA, .Pin = PIN2, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PA2
 	GPIO_Structure RELE_OFF = {.GPIOx = GPIOA, .Pin = PIN3, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PA3
+	
+	GPIO_Structure ADG_IN1 = {.GPIOx = GPIOE, .Pin = PIN2, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PE2
+	GPIO_Structure ADG_S1 = {.GPIOx = GPIOE, .Pin = PIN3, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PE3
+	
+	GPIO_Structure ADG_IN2 = {.GPIOx = GPIOE, .Pin = PIN4, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PE4
+	GPIO_Structure ADG_S2 = {.GPIOx = GPIOE, .Pin = PIN5, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PE5
+	
+	GPIO_Structure ADG_IN3 = {.GPIOx = GPIOE, .Pin = PIN6, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PE6
+	GPIO_Structure ADG_S3 = {.GPIOx = GPIOC, .Pin = PIN13, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PС13
+	
+	GPIO_Structure ADG_IN4 = {.GPIOx = GPIOC, .Pin = PIN2, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PC2
+	GPIO_Structure ADG_S4 = {.GPIOx = GPIOC, .Pin = PIN3, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PС3
 
 /*-----------------------------------------------------------------------------------------------*/
+	
+/*флаги*/	
+	uint8_t flagOKUSB = 0;
+	uint8_t flagUpdateADC = 0;
+	uint8_t flagUpdateADC1 = 0;
+	
+	
 /*var для разного*/
 uint8_t tst = 0;
 //uint8_t tstRele = 0;
 float rez_temp = 3;
 uint8_t data11[100];
 
+	
+	
 int main ()
  {
 	 
 	AHB1_ENABLE_PERIPHERY(RCC_AHB1ENR_GPIOAEN);/*LED2 PA6,LED3 PA7*/
 	AHB1_ENABLE_PERIPHERY(RCC_AHB1ENR_GPIOFEN);/*LED0 PF9,LED1 PF10*/
+	AHB1_ENABLE_PERIPHERY(RCC_AHB1ENR_GPIOEEN);/*LED0 PF9,LED1 PF10*/
+	AHB1_ENABLE_PERIPHERY(RCC_AHB1ENR_GPIOCEN);/*LED0 PF9,LED1 PF10*/
 
 
 	GPIO_Structure LED_0 = {.GPIOx = GPIOF, .Pin = PIN9, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//stm32f407zgt6
@@ -38,49 +75,49 @@ int main ()
 	GPIO_Init(&LED_0);
 	GPIO_Init(&LED_1);
 	
+	/*установим порты*/
 	GPIO_Init(&RELE_ON);
 	GPIO_Init(&RELE_OFF);
+	ODR_0 (&RELE_ON);
+	ODR_1 (&RELE_OFF);
+	
+	GPIO_Init(&ADG_IN1);
+	GPIO_Init(&ADG_S1);
+	ODR_0 (&ADG_IN1);
+	ODR_0 (&ADG_S1);
+	
+	GPIO_Init(&ADG_IN2);
+	GPIO_Init(&ADG_S2);
+	ODR_0 (&ADG_IN2);
+	ODR_0 (&ADG_S2);
+	
+	GPIO_Init(&ADG_IN3);
+	GPIO_Init(&ADG_S3);
+	ODR_0 (&ADG_IN3);
+	ODR_0 (&ADG_S3);
+	
+	GPIO_Init(&ADG_IN4);
+	GPIO_Init(&ADG_S4);
+	ODR_0 (&ADG_IN4);
+	ODR_0 (&ADG_S4);
+
+	/*---------------*/
 	
 	Connect_Event_ADC(Handler_ADC_Event);
 	
-	Work_USB();
 	ADC_Init(ADC1);
+	Work_USB();
 	
-	ODR_1 (&RELE_ON);
-	ODR_0 (&RELE_OFF);
 
 while (1)
   {
-//		ODR_Xor(&LED_7);
-//    ODR_Xor(&LED_6);
-		ODR_Xor(&LED_0);
-    ODR_Xor(&LED_1);
-		
 
-//		if (tstRele == 1)
-//		{
-//		ODR_1(&RELE_ON);
-//		delay_ms(10);	
-//		ODR_0(&RELE_ON);
-//		ODR_0(&RELE_OFF);
-//			tstRele = 0;
-//		}
-//		else if (tstRele == 0)
-//		{
-//			ODR_0(&RELE_ON);
-//			ODR_1(&RELE_OFF);
-//			delay_ms(10);
-//			ODR_0(&RELE_OFF);
-//			tstRele = 1;
-//		}
-//		
-//		if(tst == 1)
-//		{
-//			USB_send_data(data11, 15);
-//		}
-		
-		
-		delay_ms(1);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			ODR_Xor(&LED_0);
+			ODR_Xor(&LED_1);
+			delay_ms (300);
+	
   }
 
 return 0;
@@ -123,14 +160,17 @@ void Work_USB()
   USB_Init_GPIO();
 
   USB_Init_Reg();
-
+	
   __enable_irq ();
+	
+	
 }
 
 /*-----------------------------------------------------------------------------------------------*/
 /*Обработчик USB по прерыванию*/
 uint32_t USB_Handler_Recieve_data(uint16_t length)
 {
+	
   /*Принять*/
   uint8_t *data = EndPoint[1].rxBuffer_ptr;
   char in_usb_data[SIZE_BUFF_USB];
@@ -139,9 +179,9 @@ uint32_t USB_Handler_Recieve_data(uint16_t length)
     {
       in_usb_data[i] = data[i];
     }
-
-	Decoder_usb(in_usb_data,length);
 		
+	Decoder_usb(in_usb_data,length);
+
   /*Передать*/
   //USB_send_data(in_usb_data, length); //для тестов
 
@@ -149,55 +189,23 @@ uint32_t USB_Handler_Recieve_data(uint16_t length)
 }
 
 /*-----------------------------------------------------------------------------------------------*/
+
 void Handler_ADC_Event(uint16_t adcData, float adcVoltage)
 {
-
   char buff_str_temp[50];
-  char buff_str_PWR[50];
-  char buff_str_Step[50];
 
-  sprintf(buff_str_temp, "Volt=%.2fV", adcVoltage);
-
-//  sprintf(buff_str_Step, "Step temp=%d  ", pwr_str.step_temp);
-//  sprintf(buff_str_PWR, "Fill PWR=%.2d", pwr_str.fill_Factor);
-//sprintf(buff_str_temp, "Curr.Temp=%.1fC  ", rez_temp);
-	
-	
-  
+  sprintf(buff_str_temp, "Volt=%.3fV", adcVoltage);
 
   for (uint32_t i = 0; i < 15; i++)
     {
       data11[i] = buff_str_temp[i];
     }
-  //USB_send_data(data11, 15);
-  //SSD1306_Clear(&ssd);
-
-//  current_screen.str0 = buff_str_temp;
-//  current_screen.x0 = 10;
-
-////  current_screen.str1 = buff_str_temp;
-////  current_screen.x1 = 10;
-
-//  current_screen.str2 = buff_str_pwr_on;
-//  current_screen.x2 = 10;
-
-////  current_screen.str3 = rezultReadUsart;
-////  current_screen.x3 = 10;
-
-//  current_screen.str4 = buff_str_Step;
-//  current_screen.x4 = 10;
-
-//  current_screen.str5 = buff_str_PWR;
-//  current_screen.x5 = 10;
-
-//  Work_Screen(&ssd, &current_screen);
-
-//  Handler_ADC_PWR(&pwr_str, adcData, &rez_temp);
 }
 
 /*-----------------------------------------------------------------------------------------------*/
 void Decoder_usb(char *data, uint16_t len)
 {
+
 	char in_usb_data[SIZE_BUFF_USB];
 
   for (uint32_t i = 0; i < len; i++)
@@ -207,24 +215,96 @@ void Decoder_usb(char *data, uint16_t len)
 
 		if (Comparator_Arr(btn_ON_RELE, in_usb_data, len))
     {/*вынести в метод*/
+			flagOKUSB = 1;
       ODR_1(&RELE_ON);
 			delay_ms(10);	
 			ODR_0(&RELE_ON);
 			ODR_0(&RELE_OFF);
-			USB_send_data(data11, 15);
-			ODR_Xor(&LED_7);
+			Enable_ADC();
     }
 		
 		if (Comparator_Arr(btn_OFF_RELE, in_usb_data, len))
     {/*вынести в метод*/
+			flagOKUSB = 0;
 			ODR_0(&RELE_ON);
 			ODR_1(&RELE_OFF);
 			delay_ms(10);
 			ODR_0(&RELE_OFF);
-			USB_send_data(data11, 15);
-			ODR_Xor(&LED_6);
+			Enable_ADC();
     }
-
+		
+		if (Comparator_Arr(btn_ADC_READ, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+			USB_send_data(data11, len);
+    }
+		
+		
+		if (Comparator_Arr(btn_ADG_IN1_ON, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_1 (&ADG_IN1);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
+		if (Comparator_Arr(btn_ADG_S1_ON, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_1 (&ADG_S1);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
+		if (Comparator_Arr(btn_ADG_IN1_OFF, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_0 (&ADG_IN1);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
+		if (Comparator_Arr(btn_ADG_S1_OFF, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_0 (&ADG_S1);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
+		
+		
+		if (Comparator_Arr(btn_ADG_IN2, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_Xor (&ADG_IN2);
+    }
+		
+		if (Comparator_Arr(btn_ADG_S2, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_Xor (&ADG_S2);
+    }
+		
+		if (Comparator_Arr(btn_ADG_IN3, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_Xor (&ADG_IN3);
+    }
+		
+		if (Comparator_Arr(btn_ADG_S3, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_Xor (&ADG_S3);
+    }
+		
+		if (Comparator_Arr(btn_ADG_IN4, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_Xor (&ADG_IN4);
+    }
+		
+		if (Comparator_Arr(btn_ADG_S4, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_Xor (&ADG_S4);
+    }
 
 }
 

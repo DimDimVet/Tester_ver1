@@ -64,7 +64,7 @@ void USB_Init_Reg()
 	
 	Init_EP();
 	
-	NVIC_SetPriority(OTG_FS_IRQn, 6);
+	NVIC_SetPriority(OTG_FS_IRQn, 1);
 	NVIC_EnableIRQ(OTG_FS_IRQn);
 	
 }
