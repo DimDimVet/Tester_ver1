@@ -13,12 +13,20 @@ char btn_ADG_S1_ON[SIZE_BUFF_USB] = BTN_ADG_S1_ON_FLAG_USB;
 char btn_ADG_IN1_OFF[SIZE_BUFF_USB] = BTN_ADG_IN1_OFF_FLAG_USB;
 char btn_ADG_S1_OFF[SIZE_BUFF_USB] = BTN_ADG_S1_OFF_FLAG_USB;
 
-char btn_ADG_IN2[SIZE_BUFF_USB] = BTN_ADG_IN2_FLAG_USB;
-char btn_ADG_S2[SIZE_BUFF_USB] = BTN_ADG_S2_FLAG_USB;
-char btn_ADG_IN3[SIZE_BUFF_USB] = BTN_ADG_IN3_FLAG_USB;
-char btn_ADG_S3[SIZE_BUFF_USB] = BTN_ADG_S3_FLAG_USB;
-char btn_ADG_IN4[SIZE_BUFF_USB] = BTN_ADG_IN4_FLAG_USB;
-char btn_ADG_S4[SIZE_BUFF_USB] = BTN_ADG_S4_FLAG_USB;
+char btn_ADG_IN2_ON[SIZE_BUFF_USB] = BTN_ADG_IN2_ON_FLAG_USB;
+char btn_ADG_S2_ON[SIZE_BUFF_USB] = BTN_ADG_S2_ON_FLAG_USB;
+char btn_ADG_IN2_OFF[SIZE_BUFF_USB] = BTN_ADG_IN2_OFF_FLAG_USB;
+char btn_ADG_S2_OFF[SIZE_BUFF_USB] = BTN_ADG_S2_OFF_FLAG_USB;
+
+char btn_ADG_IN3_ON[SIZE_BUFF_USB] = BTN_ADG_IN3_ON_FLAG_USB;
+char btn_ADG_S3_ON[SIZE_BUFF_USB] = BTN_ADG_S3_ON_FLAG_USB;
+char btn_ADG_IN3_OFF[SIZE_BUFF_USB] = BTN_ADG_IN3_OFF_FLAG_USB;
+char btn_ADG_S3_OFF[SIZE_BUFF_USB] = BTN_ADG_S3_OFF_FLAG_USB;
+
+char btn_ADG_IN4_ON[SIZE_BUFF_USB] = BTN_ADG_IN4_ON_FLAG_USB;
+char btn_ADG_S4_ON[SIZE_BUFF_USB] = BTN_ADG_S4_ON_FLAG_USB;
+char btn_ADG_IN4_OFF[SIZE_BUFF_USB] = BTN_ADG_IN4_OFF_FLAG_USB;
+char btn_ADG_S4_OFF[SIZE_BUFF_USB] = BTN_ADG_S4_OFF_FLAG_USB;
 
 /*-----------------------------------------------------------------------------------------------*/
 
@@ -273,38 +281,103 @@ void Decoder_usb(char *data, uint16_t len)
 			ODR_Xor(&LED_6);
 			Enable_ADC();
     }
-		
-		
-		
-		if (Comparator_Arr(btn_ADG_IN2, in_usb_data, len))
+		/*-*/
+		if (Comparator_Arr(btn_ADG_IN2_ON, in_usb_data, len))
     {/*вынести в метод*/
-			ODR_Xor (&ADG_IN2);
+			ODR_1 (&ADG_IN2);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
     }
 		
-		if (Comparator_Arr(btn_ADG_S2, in_usb_data, len))
+		if (Comparator_Arr(btn_ADG_S2_ON, in_usb_data, len))
     {/*вынести в метод*/
-			ODR_Xor (&ADG_S2);
+			ODR_1 (&ADG_S2);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
     }
 		
-		if (Comparator_Arr(btn_ADG_IN3, in_usb_data, len))
+		if (Comparator_Arr(btn_ADG_IN2_OFF, in_usb_data, len))
     {/*вынести в метод*/
-			ODR_Xor (&ADG_IN3);
+			ODR_0 (&ADG_IN2);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
     }
 		
-		if (Comparator_Arr(btn_ADG_S3, in_usb_data, len))
+		if (Comparator_Arr(btn_ADG_S2_OFF, in_usb_data, len))
     {/*вынести в метод*/
-			ODR_Xor (&ADG_S3);
+			ODR_0 (&ADG_S2);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		/*-*/
+		if (Comparator_Arr(btn_ADG_IN3_ON, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_1 (&ADG_IN3);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
     }
 		
-		if (Comparator_Arr(btn_ADG_IN4, in_usb_data, len))
+		if (Comparator_Arr(btn_ADG_S3_ON, in_usb_data, len))
     {/*вынести в метод*/
-			ODR_Xor (&ADG_IN4);
+			ODR_1 (&ADG_S3);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
     }
 		
-		if (Comparator_Arr(btn_ADG_S4, in_usb_data, len))
+		if (Comparator_Arr(btn_ADG_IN3_OFF, in_usb_data, len))
     {/*вынести в метод*/
-			ODR_Xor (&ADG_S4);
+			ODR_0 (&ADG_IN3);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
     }
+		
+		if (Comparator_Arr(btn_ADG_S3_OFF, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_0 (&ADG_S3);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		/*-*/
+		if (Comparator_Arr(btn_ADG_IN4_ON, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_1 (&ADG_IN4);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
+		if (Comparator_Arr(btn_ADG_S4_ON, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_1 (&ADG_S4);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
+		if (Comparator_Arr(btn_ADG_IN4_OFF, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_0 (&ADG_IN4);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
+		if (Comparator_Arr(btn_ADG_S4_OFF, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_0 (&ADG_S4);
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
 
 }
 

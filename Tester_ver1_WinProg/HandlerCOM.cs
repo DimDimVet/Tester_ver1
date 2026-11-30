@@ -30,10 +30,16 @@ namespace Tester_ver1_WinProg
         public string comandAdgIn2OFF = "BtnAdgIn2OFF";
         public string comandAdgS2OFF = "BtnAdgS2OFF";
 
-        public string comandAdgIn3 = "BtnAdgIn3";
-        public string comandAdgS3 = "BtnAdgS3";
-        public string comandAdgIn4 = "BtnAdgIn4";
-        public string comandAdgS4 = "BtnAdgS4";
+        public string comandAdgIn3ON = "BtnAdgIn3ON";
+        public string comandAdgS3ON = "BtnAdgS3ON";
+        public string comandAdgIn3OFF = "BtnAdgIn3OFF";
+        public string comandAdgS3OFF = "BtnAdgS3OFF";
+
+        public string comandAdgIn4ON = "BtnAdgIn4ON";
+        public string comandAdgS4ON = "BtnAdgS4ON";
+        public string comandAdgIn4OFF = "BtnAdgIn4OFF";
+        public string comandAdgS4OFF = "BtnAdgS4OFF";
+
         public string btnComandOnOff = "BtnOnOff";
 
         public HandlerCOM(ViewModel _vm)
@@ -78,11 +84,15 @@ namespace Tester_ver1_WinProg
             vm.AdgIn2OFFBtnIsEnable = true;
             vm.AdgS2OFFBtnIsEnable = true;
 
-            vm.AdgIn3BtnIsEnable = true;
-            vm.AdgS3BtnIsEnable = true;
+            vm.AdgIn3ONBtnIsEnable = true;
+            vm.AdgS3ONBtnIsEnable = true;
+            vm.AdgIn3OFFBtnIsEnable = true;
+            vm.AdgS3OFFBtnIsEnable = true;
 
-            vm.AdgIn4BtnIsEnable = true;
-            vm.AdgS4BtnIsEnable = true;
+            vm.AdgIn4ONBtnIsEnable = true;
+            vm.AdgS4ONBtnIsEnable = true;
+            vm.AdgIn4OFFBtnIsEnable = true;
+            vm.AdgS4OFFBtnIsEnable = true;
         }
 
         public void SetPort()

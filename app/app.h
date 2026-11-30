@@ -27,12 +27,20 @@
 #define BTN_ADG_IN1_OFF_FLAG_USB "BtnAdgIn1OFF#\n"
 #define BTN_ADG_S1_OFF_FLAG_USB "BtnAdgS1OFF#\n"
 
-#define BTN_ADG_IN2_FLAG_USB "BtnAdgIn2#\n"
-#define BTN_ADG_S2_FLAG_USB "BtnAdgS2#\n"
-#define BTN_ADG_IN3_FLAG_USB "BtnAdgIn3#\n"
-#define BTN_ADG_S3_FLAG_USB "BtnAdgS3#\n"
-#define BTN_ADG_IN4_FLAG_USB "BtnAdgIn4#\n"
-#define BTN_ADG_S4_FLAG_USB "BtnAdgS4#\n"
+#define BTN_ADG_IN2_ON_FLAG_USB "BtnAdgIn2ON#\n"
+#define BTN_ADG_S2_ON_FLAG_USB "BtnAdgS2ON#\n"
+#define BTN_ADG_IN2_OFF_FLAG_USB "BtnAdgIn2OFF#\n"
+#define BTN_ADG_S2_OFF_FLAG_USB "BtnAdgS2OFF#\n"
+
+#define BTN_ADG_IN3_ON_FLAG_USB "BtnAdgIn3ON#\n"
+#define BTN_ADG_S3_ON_FLAG_USB "BtnAdgS3ON#\n"
+#define BTN_ADG_IN3_OFF_FLAG_USB "BtnAdgIn3OFF#\n"
+#define BTN_ADG_S3_OFF_FLAG_USB "BtnAdgS3OFF#\n"
+
+#define BTN_ADG_IN4_ON_FLAG_USB "BtnAdgIn4ON#\n"
+#define BTN_ADG_S4_ON_FLAG_USB "BtnAdgS4ON#\n"
+#define BTN_ADG_IN4_OFF_FLAG_USB "BtnAdgIn4OFF#\n"
+#define BTN_ADG_S4_OFF_FLAG_USB "BtnAdgS4OFF#\n"
 
 void Work_USB();
 void Handler_ADC_Event(uint16_t adcData, float adcVoltage);
