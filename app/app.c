@@ -48,6 +48,8 @@ char btn_ADG_S4_OFF[SIZE_BUFF_USB] = BTN_ADG_S4_OFF_FLAG_USB;
 	
 	GPIO_Structure ADG_IN4 = {.GPIOx = GPIOC, .Pin = PIN2, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PC2
 	GPIO_Structure ADG_S4 = {.GPIOx = GPIOC, .Pin = PIN3, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PС3
+	
+	GPIO_Structure IZM_IN1 = {.GPIOx = GPIOC, .Pin = PIN4, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PС4
 
 /*-----------------------------------------------------------------------------------------------*/
 	
@@ -108,6 +110,9 @@ int main ()
 	GPIO_Init(&ADG_S4);
 	ODR_0 (&ADG_IN4);
 	ODR_0 (&ADG_S4);
+	
+	GPIO_Init(&IZM_IN1);
+	ODR_1 (&IZM_IN1);
 
 	/*---------------*/
 	
