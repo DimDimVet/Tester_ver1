@@ -5,6 +5,7 @@ using System.IO.Ports;
 using System.Linq;
 using System.Text;
 using System.Windows;
+using System.Windows.Media;
 
 namespace Tester_ver1_WinProg
 {
@@ -19,6 +20,11 @@ namespace Tester_ver1_WinProg
         public string comandOFFRELE = "BtnOffRELE";
 
         public string comandADCRead = "BtnADCRead";
+
+        public string comandADCIN1 = "BtnADCIN1";
+        public string comandADCIN2 = "BtnADCIN2";
+        public string comandADCIN3 = "BtnADCIN3";
+        public string comandADCIN4 = "BtnADCIN4";
 
         public string comandAdgIn1ON = "BtnAdgIn1ON";
         public string comandAdgS1ON = "BtnAdgS1ON";
@@ -40,8 +46,6 @@ namespace Tester_ver1_WinProg
         public string comandAdgIn4OFF = "BtnAdgIn4OFF";
         public string comandAdgS4OFF = "BtnAdgS4OFF";
 
-        public string btnComandOnOff = "BtnOnOff";
-
         public HandlerCOM(ViewModel _vm)
         {
             vm = _vm;
@@ -57,8 +61,11 @@ namespace Tester_ver1_WinProg
         private ObservableCollection<StopBits> StopBitsCombo;
         private ObservableCollection<Handshake> HandshakeCombo;
 
+        public Brush ColorOn = new SolidColorBrush(Color.FromArgb(0xFF, 0x32, 0xEB, 0x35));
+        public Brush ColorOFF = new SolidColorBrush(Color.FromArgb(0xFF, 0xEB, 0xE4, 0x32));
         public void InitSerialPort()
         {
+            
             port = new SerialPort();
             SetPort();
 
@@ -69,30 +76,35 @@ namespace Tester_ver1_WinProg
             vm.OpenBtnIsEnable = true;
             vm.ClearBtnIsEnable = true;
 
-            vm.ReleONBtnIsEnable = true;
-            vm.ReleOFFBtnIsEnable = true;
+            vm.ReleONBackground = ColorOFF;
+            vm.ReleOFFBackground = ColorOn;
 
-            vm.ADCReadBtnIsEnable = true;
+            vm.ADCReadBackground = ColorOFF;
 
-            vm.AdgIn1ONBtnIsEnable = true;
-            vm.AdgS1ONBtnIsEnable = true;
-            vm.AdgIn1OFFBtnIsEnable = true;
-            vm.AdgS1OFFBtnIsEnable = true;
+            vm.AdgIn1ONBackground = ColorOFF;
+            vm.AdgS1ONBackground = ColorOFF;
+            vm.AdgIn1OFFBackground = ColorOFF;
+            vm.AdgS1OFFBackground = ColorOFF;
 
-            vm.AdgIn2ONBtnIsEnable = true;
-            vm.AdgS2ONBtnIsEnable = true;
-            vm.AdgIn2OFFBtnIsEnable = true;
-            vm.AdgS2OFFBtnIsEnable = true;
+            vm.AdgIn2ONBackground = ColorOFF;
+            vm.AdgS2ONBackground = ColorOFF;
+            vm.AdgIn2OFFBackground = ColorOFF;
+            vm.AdgS2OFFBackground = ColorOFF;
 
-            vm.AdgIn3ONBtnIsEnable = true;
-            vm.AdgS3ONBtnIsEnable = true;
-            vm.AdgIn3OFFBtnIsEnable = true;
-            vm.AdgS3OFFBtnIsEnable = true;
+            vm.AdgIn3ONBackground = ColorOFF;
+            vm.AdgS3ONBackground = ColorOFF;
+            vm.AdgIn3OFFBackground = ColorOFF;
+            vm.AdgS3OFFBackground = ColorOFF;
 
-            vm.AdgIn4ONBtnIsEnable = true;
-            vm.AdgS4ONBtnIsEnable = true;
-            vm.AdgIn4OFFBtnIsEnable = true;
-            vm.AdgS4OFFBtnIsEnable = true;
+            vm.AdgIn4ONBackground = ColorOFF;
+            vm.AdgS4ONBackground = ColorOFF;
+            vm.AdgIn4OFFBackground = ColorOFF;
+            vm.AdgS4OFFBackground = ColorOFF;
+
+            vm.ADCIN1Background = ColorOFF;
+            vm.ADCIN2Background = ColorOFF;
+            vm.ADCIN3Background = ColorOFF;
+            vm.ADCIN4Background = ColorOFF;
         }
 
         public void SetPort()
@@ -141,7 +153,6 @@ namespace Tester_ver1_WinProg
             for (int i = 0; i < ports.Length; i++)
             {
                 PortCombo.Add(ports[i]);
-
             }
 
             vm.PortCombo = PortCombo;
@@ -362,5 +373,6 @@ namespace Tester_ver1_WinProg
         {
             ClosePort();
         }
+ 
     }
 }

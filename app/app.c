@@ -8,6 +8,11 @@ char btn_OFF_RELE[SIZE_BUFF_USB] = BTN_OFF_RELE_FLAG_USB;
 
 char btn_ADC_READ[SIZE_BUFF_USB] = BTN_ADC_READ_FLAG_USB;
 
+char btn_ADC_IN1[SIZE_BUFF_USB] = BTN_ADC_IN1_FLAG_USB; 
+char btn_ADC_IN2[SIZE_BUFF_USB] = BTN_ADC_IN2_FLAG_USB;
+char btn_ADC_IN3[SIZE_BUFF_USB] = BTN_ADC_IN3_FLAG_USB;
+char btn_ADC_IN4[SIZE_BUFF_USB] = BTN_ADC_IN4_FLAG_USB;
+
 char btn_ADG_IN1_ON[SIZE_BUFF_USB] = BTN_ADG_IN1_ON_FLAG_USB;
 char btn_ADG_S1_ON[SIZE_BUFF_USB] = BTN_ADG_S1_ON_FLAG_USB;
 char btn_ADG_IN1_OFF[SIZE_BUFF_USB] = BTN_ADG_IN1_OFF_FLAG_USB;
@@ -50,6 +55,9 @@ char btn_ADG_S4_OFF[SIZE_BUFF_USB] = BTN_ADG_S4_OFF_FLAG_USB;
 	GPIO_Structure ADG_S4 = {.GPIOx = GPIOC, .Pin = PIN3, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PС3
 	
 	GPIO_Structure IZM_IN1 = {.GPIOx = GPIOC, .Pin = PIN4, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PС4
+	GPIO_Structure IZM_IN2 = {.GPIOx = GPIOC, .Pin = PIN5, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PС5
+	GPIO_Structure IZM_IN3 = {.GPIOx = GPIOE, .Pin = PIN7, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PE7
+	GPIO_Structure IZM_IN4 = {.GPIOx = GPIOE, .Pin = PIN8, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//PE8
 
 /*-----------------------------------------------------------------------------------------------*/
 	
@@ -75,10 +83,8 @@ int main ()
 	AHB1_ENABLE_PERIPHERY(RCC_AHB1ENR_GPIOEEN);/*LED0 PF9,LED1 PF10*/
 	AHB1_ENABLE_PERIPHERY(RCC_AHB1ENR_GPIOCEN);/*LED0 PF9,LED1 PF10*/
 
-
 	GPIO_Structure LED_0 = {.GPIOx = GPIOF, .Pin = PIN9, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//stm32f407zgt6
 	GPIO_Structure LED_1 = {.GPIOx = GPIOF, .Pin = PIN10, .Mode = GPIO_MODE_OUTPUT, .Speed = GPIO_SPEED_LOW, .Pull = GPIO_PUPDR_PULLUP};//stm32f407zgt6
-	
 	
 	GPIO_Init(&LED_7);
 	GPIO_Init(&LED_6);
@@ -112,7 +118,16 @@ int main ()
 	ODR_0 (&ADG_S4);
 	
 	GPIO_Init(&IZM_IN1);
-	ODR_1 (&IZM_IN1);
+	ODR_0 (&IZM_IN1);
+	
+	GPIO_Init(&IZM_IN2);
+	ODR_1 (&IZM_IN2);
+	
+	GPIO_Init(&IZM_IN3);
+	ODR_1 (&IZM_IN3);
+	
+	GPIO_Init(&IZM_IN4);
+	ODR_0 (&IZM_IN4);
 
 	/*---------------*/
 	
@@ -226,6 +241,7 @@ void Decoder_usb(char *data, uint16_t len)
       in_usb_data[i] = data[i];
     }
 
+		/*Реле*/
 		if (Comparator_Arr(btn_ON_RELE, in_usb_data, len))
     {/*вынести в метод*/
 			flagOKUSB = 1;
@@ -246,6 +262,7 @@ void Decoder_usb(char *data, uint16_t len)
 			Enable_ADC();
     }
 		
+		/*АЦП*/
 		if (Comparator_Arr(btn_ADC_READ, in_usb_data, len))
     {/*вынести в метод*/
 			ODR_Xor(&LED_7);
@@ -254,7 +271,55 @@ void Decoder_usb(char *data, uint16_t len)
 			USB_send_data(data11, len);
     }
 		
+		if (Comparator_Arr(btn_ADC_IN1, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_1 (&IZM_IN1);/*1=1 0=0*/
+			ODR_1 (&IZM_IN2);/*1=0 0=1*/
+			ODR_1 (&IZM_IN3);/*1=0 0=1*/
+			ODR_0 (&IZM_IN4);/*1=1 0=0*/
+			
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
 		
+		if (Comparator_Arr(btn_ADC_IN2, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_0 (&IZM_IN1);/*1=1 0=0*/
+			ODR_0 (&IZM_IN2);/*1=0 0=1*/
+			ODR_1 (&IZM_IN3);/*1=0 0=1*/
+			ODR_0 (&IZM_IN4);/*1=1 0=0*/
+			
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
+		if (Comparator_Arr(btn_ADC_IN3, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_0 (&IZM_IN1);/*1=1 0=0*/
+			ODR_1 (&IZM_IN2);/*1=0 0=1*/
+			ODR_0 (&IZM_IN3);/*1=0 0=1*/
+			ODR_0 (&IZM_IN4);/*1=1 0=0*/
+			
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
+		if (Comparator_Arr(btn_ADC_IN4, in_usb_data, len))
+    {/*вынести в метод*/
+			ODR_0 (&IZM_IN1);/*1=1 0=0*/
+			ODR_1 (&IZM_IN2);/*1=0 0=1*/
+			ODR_1 (&IZM_IN3);/*1=0 0=1*/
+			ODR_1 (&IZM_IN4);/*1=1 0=0*/
+			
+			ODR_Xor(&LED_7);
+			ODR_Xor(&LED_6);
+			Enable_ADC();
+    }
+		
+		/*Каналы*/
 		if (Comparator_Arr(btn_ADG_IN1_ON, in_usb_data, len))
     {/*вынести в метод*/
 			ODR_1 (&ADG_IN1);
@@ -382,7 +447,6 @@ void Decoder_usb(char *data, uint16_t len)
 			ODR_Xor(&LED_6);
 			Enable_ADC();
     }
-		
 
 }
 

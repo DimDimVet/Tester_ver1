@@ -22,6 +22,11 @@
 
 #define BTN_ADC_READ_FLAG_USB "BtnADCRead#\n"
 
+#define BTN_ADC_IN1_FLAG_USB "BtnADCIN1#\n"
+#define BTN_ADC_IN2_FLAG_USB "BtnADCIN2#\n"
+#define BTN_ADC_IN3_FLAG_USB "BtnADCIN3#\n"
+#define BTN_ADC_IN4_FLAG_USB "BtnADCIN4#\n"
+
 #define BTN_ADG_IN1_ON_FLAG_USB "BtnAdgIn1ON#\n"
 #define BTN_ADG_S1_ON_FLAG_USB "BtnAdgS1ON#\n"
 #define BTN_ADG_IN1_OFF_FLAG_USB "BtnAdgIn1OFF#\n"

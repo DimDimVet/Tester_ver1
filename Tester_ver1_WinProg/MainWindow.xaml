@@ -132,37 +132,41 @@
             <TextBox Grid.Row="0" Grid.Column="0" x:Name="LogBox" Text="{Binding LogText}" VerticalScrollBarVisibility="Auto" AcceptsReturn="True" IsReadOnly="True" TextWrapping="WrapWithOverflow" FontFamily="Consolas" Margin="0,0,0,0" Background="#FF4E50B2"/>
 
             <StackPanel Grid.Row="0" Grid.Column="2" Orientation="Horizontal" Margin="0,0,0,0" Height="18" VerticalAlignment="Center" HorizontalAlignment="Center">
-                <Button x:Name="ReleONBtn" Content="ReleON" IsEnabled="{Binding ReleONBtnIsEnable}"  Command="{Binding ReleONBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="ReleOFFBtn" Content="ReleOFF" IsEnabled="{Binding ReleOFFBtnIsEnable}"  Command="{Binding ReleOFFBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="ADCReadBtn" Content="ADCRead" IsEnabled="{Binding ADCReadBtnIsEnable}"  Command="{Binding ADCReadBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
+                <Button x:Name="ReleONBtn" Content="ReleON" Command="{Binding ReleONBtnClick}" Margin="0,0,2,0" Background="{Binding ReleONBackground}"/>
+                <Button x:Name="ReleOFFBtn" Content="ReleOFF" Command="{Binding ReleOFFBtnClick}" Margin="0,0,2,0" Background="{Binding ReleOFFBackground}"/>
+                <Button x:Name="ADCReadBtn" Content="ADCRead" Command="{Binding ADCReadBtnClick}" Margin="0,0,2,0" Background="{Binding ADCReadBackground}"/>
             </StackPanel>
 
             <StackPanel Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="3" Orientation="Horizontal" Margin="0,0,0,0" Height="18" VerticalAlignment="Center" HorizontalAlignment="Center">
-                <Button x:Name="AdgIn1ONBtn" Content="AdgIn1ON" IsEnabled="{Binding AdgIn1ONBtnIsEnable}"  Command="{Binding AdgIn1ONBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgS1ONBtn" Content="AdgS1ON" IsEnabled="{Binding AdgS1ONBtnIsEnable}"  Command="{Binding AdgS1ONBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgIn1OFFBtn" Content="AdgIn1OFF" IsEnabled="{Binding AdgIn1OFFBtnIsEnable}"  Command="{Binding AdgIn1OFFBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgS1OFFBtn" Content="AdgS1OFF" IsEnabled="{Binding AdgS1OFFBtnIsEnable}"  Command="{Binding AdgS1OFFBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
+                <Button x:Name="AdgIn1ONBtn" Content="AdgIn1ON" Command="{Binding AdgIn1ONBtnClick}" Margin="0,0,2,0" Background="{Binding AdgIn1ONBackground}"/>
+                <Button x:Name="AdgS1ONBtn" Content="AdgS1ON" Command="{Binding AdgS1ONBtnClick}" Margin="0,0,2,0" Background="{Binding AdgS1ONBackground}"/>
+                <Button x:Name="AdgIn1OFFBtn" Content="AdgIn1OFF" Command="{Binding AdgIn1OFFBtnClick}" Margin="0,0,2,0" Background="{Binding AdgIn1OFFBackground}"/>
+                <Button x:Name="AdgS1OFFBtn" Content="AdgS1OFF" Command="{Binding AdgS1OFFBtnClick}" Margin="0,0,2,0" Background="{Binding AdgS1OFFBackground}"/>
+                <Button x:Name="ADCIN1Btn" Content="ADCIN1" Command="{Binding ADCIN1BtnClick}" Margin="0,0,2,0" Background="{Binding ADCIN1Background}"/>
             </StackPanel>
 
             <StackPanel Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="3" Orientation="Horizontal" Margin="0,0,0,0" Height="18" VerticalAlignment="Center" HorizontalAlignment="Center">
-                <Button x:Name="AdgIn2ONBtn" Content="AdgIn2ON" IsEnabled="{Binding AdgIn2ONBtnIsEnable}"  Command="{Binding AdgIn2ONBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgS2ONBtn" Content="AdgS2ON" IsEnabled="{Binding AdgS2ONBtnIsEnable}"  Command="{Binding AdgS2ONBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgIn2OFFBtn" Content="AdgIn2OFF" IsEnabled="{Binding AdgIn2OFFBtnIsEnable}"  Command="{Binding AdgIn2OFFBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgS2OFFBtn" Content="AdgS2OFF" IsEnabled="{Binding AdgS2OFFBtnIsEnable}"  Command="{Binding AdgS2OFFBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
+                <Button x:Name="AdgIn2ONBtn" Content="AdgIn2ON" Command="{Binding AdgIn2ONBtnClick}" Margin="0,0,2,0" Background="{Binding AdgIn2ONBackground}"/>
+                <Button x:Name="AdgS2ONBtn" Content="AdgS2ON" Command="{Binding AdgS2ONBtnClick}" Margin="0,0,2,0" Background="{Binding AdgS2ONBackground}"/>
+                <Button x:Name="AdgIn2OFFBtn" Content="AdgIn2OFF" Command="{Binding AdgIn2OFFBtnClick}" Margin="0,0,2,0" Background="{Binding AdgIn2OFFBackground}"/>
+                <Button x:Name="AdgS2OFFBtn" Content="AdgS2OFF" Command="{Binding AdgS2OFFBtnClick}" Margin="0,0,2,0" Background="{Binding AdgS2OFFBackground}"/>
+                <Button x:Name="ADCIN2Btn" Content="ADCIN2" Command="{Binding ADCIN2BtnClick}" Margin="0,0,2,0" Background="{Binding ADCIN2Background}"/>
             </StackPanel>
 
             <StackPanel Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="3" Orientation="Horizontal" Margin="0,0,0,0" Height="18" VerticalAlignment="Center" HorizontalAlignment="Center">
-                <Button x:Name="AdgIn3ONBtn" Content="AdgIn3ON" IsEnabled="{Binding AdgIn3ONBtnIsEnable}"  Command="{Binding AdgIn3ONBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgS3ONBtn" Content="AdgS3ON" IsEnabled="{Binding AdgS3ONBtnIsEnable}"  Command="{Binding AdgS3ONBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgIn3OFFBtn" Content="AdgIn3OFF" IsEnabled="{Binding AdgIn3OFFBtnIsEnable}"  Command="{Binding AdgIn3OFFBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgS3OFFBtn" Content="AdgS3OFF" IsEnabled="{Binding AdgS3OFFBtnIsEnable}"  Command="{Binding AdgS3OFFBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
+                <Button x:Name="AdgIn3ONBtn" Content="AdgIn3ON" Command="{Binding AdgIn3ONBtnClick}" Margin="0,0,2,0" Background="{Binding AdgIn3ONBackground}"/>
+                <Button x:Name="AdgS3ONBtn" Content="AdgS3ON" Command="{Binding AdgS3ONBtnClick}" Margin="0,0,2,0" Background="{Binding AdgS3ONBackground}"/>
+                <Button x:Name="AdgIn3OFFBtn" Content="AdgIn3OFF" Command="{Binding AdgIn3OFFBtnClick}" Margin="0,0,2,0" Background="{Binding AdgIn3OFFBackground}"/>
+                <Button x:Name="AdgS3OFFBtn" Content="AdgS3OFF" Command="{Binding AdgS3OFFBtnClick}" Margin="0,0,2,0" Background="{Binding AdgS3OFFBackground}"/>
+                <Button x:Name="ADCIN3Btn" Content="ADCIN3" Command="{Binding ADCIN3BtnClick}" Margin="0,0,2,0" Background="{Binding ADCIN3Background}"/>
             </StackPanel>
             
             <StackPanel Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="3" Orientation="Horizontal" Margin="0,0,0,0" Height="18" VerticalAlignment="Center" HorizontalAlignment="Center">
-                <Button x:Name="AdgIn4ONBtn" Content="AdgIn4ON" IsEnabled="{Binding AdgIn4ONBtnIsEnable}"  Command="{Binding AdgIn4ONBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgS4ONBtn" Content="AdgS4ON" IsEnabled="{Binding AdgS4ONBtnIsEnable}"  Command="{Binding AdgS4ONBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgIn4OFFBtn" Content="AdgIn4OFF" IsEnabled="{Binding AdgIn4OFFBtnIsEnable}"  Command="{Binding AdgIn4OFFBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
-                <Button x:Name="AdgS4OFFBtn" Content="AdgS4OFF" IsEnabled="{Binding AdgS4OFFBtnIsEnable}"  Command="{Binding AdgS4OFFBtnClick}" Margin="0,0,2,0" Background="#FFEBE432"/>
+                <Button x:Name="AdgIn4ONBtn" Content="AdgIn4ON" Command="{Binding AdgIn4ONBtnClick}" Margin="0,0,2,0" Background="{Binding AdgIn4ONBackground}"/>
+                <Button x:Name="AdgS4ONBtn" Content="AdgS4ON" Command="{Binding AdgS4ONBtnClick}" Margin="0,0,2,0" Background="{Binding AdgS4ONBackground}"/>
+                <Button x:Name="AdgIn4OFFBtn" Content="AdgIn4OFF" Command="{Binding AdgIn4OFFBtnClick}" Margin="0,0,2,0" Background="{Binding AdgIn4OFFBackground}"/>
+                <Button x:Name="AdgS4OFFBtn" Content="AdgS4OFF" Command="{Binding AdgS4OFFBtnClick}" Margin="0,0,2,0" Background="{Binding AdgS4OFFBackground}"/>
+                <Button x:Name="ADCIN4Btn" Content="ADCIN4" Command="{Binding ADCIN4BtnClick}" Margin="0,0,2,0" Background="{Binding ADCIN4Background}"/>
             </StackPanel>
         </Grid>
 
