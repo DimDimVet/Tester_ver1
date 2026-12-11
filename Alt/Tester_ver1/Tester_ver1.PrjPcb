@@ -67,91 +67,6 @@ GenerateClassCluster=0
 DocumentUniqueId=RIJJBUQY
 
 [Document2]
-DocumentPath=..\..\..\..\Alt_ERI\Lib\LM.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document3]
-DocumentPath=..\..\..\..\Alt_ERI\Lib\MAX.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document4]
-DocumentPath=..\..\..\..\Alt_ERI\Lib\MGZ.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document5]
-DocumentPath=..\..\..\..\Alt_ERI\Lib\TPS.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document6]
-DocumentPath=..\..\..\..\Alt_ERI\Lib\VRE-102M.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document7]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\Диоды.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -166,9 +81,9 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=AKDNZXUR
 
-[Document8]
+[Document3]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\Дросселя.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -185,7 +100,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document9]
+[Document4]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\Кварцы.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -202,7 +117,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document10]
+[Document5]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\Конденсаторы.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -219,7 +134,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document11]
+[Document6]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\Переключатели.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -236,7 +151,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document12]
+[Document7]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\Разъемы.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -253,7 +168,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document13]
+[Document8]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\Резисторы.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -270,7 +185,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=IFAJSIYH
 
-[Document14]
+[Document9]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\Микросхемы.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -287,7 +202,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=GQYJFAWA
 
-[Document15]
+[Document10]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\Микросхемы_корпуса.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -304,7 +219,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=RYCWNDXA
 
-[Document16]
+[Document11]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\SMD_корпуса.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -321,7 +236,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=UELKRBAE
 
-[Document17]
+[Document12]
 DocumentPath=..\..\..\..\Alt_ERI\Lib\Разьемы_корпуса.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -338,7 +253,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=OTBOBDMW
 
-[Document18]
+[Document13]
 DocumentPath=Tester_ver1.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -354,6 +269,23 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=HMITQWNF
+
+[Document14]
+DocumentPath=..\..\..\..\Alt_ERI\Lib\Диоды_корпуса.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=MEUGGEQY
 
 [Configuration1]
 Name=Sources
