@@ -1,0 +1,283 @@
+Added Component: Designator=BQ1(HC-49SM)
+Added Component: Designator=D1(LQFP100)
+Added Component: Designator=D2(SIP-8)
+Added Component: Designator=D3(DIP16)
+Added Component: Designator=K1(аб4.520.755)
+Added Component: Designator=R1(RC0805)
+Added Component: Designator=R2(RC0805)
+Added Component: Designator=R3(RC0805)
+Added Component: Designator=R4(RC0805)
+Added Component: Designator=R5(RC0805)
+Added Component: Designator=R6(RC0805)
+Added Component: Designator=R7(RC0805)
+Added Component: Designator=R8(RC0805)
+Added Component: Designator=R9(RC0805)
+Added Component: Designator=R10(RC0805)
+Added Component: Designator=R11(RC0805)
+Added Component: Designator=R12(RC0805)
+Added Component: Designator=R13(RC0805)
+Added Component: Designator=R14(RC0805)
+Added Component: Designator=R15(RC0805)
+Added Component: Designator=R16(RC0805)
+Added Component: Designator=R17(RC0805)
+Added Component: Designator=R18(RC0805)
+Added Component: Designator=R19(RC0805)
+Added Component: Designator=R20(RC0805)
+Added Component: Designator=R21(RC0805)
+Added Component: Designator=R22(RC0805)
+Added Component: Designator=R23(RC0805)
+Added Component: Designator=R24(RC0805)
+Added Component: Designator=R25(RC0805)
+Added Component: Designator=R26(RC0805)
+Added Component: Designator=R27(RC0805)
+Added Component: Designator=R28(RC0805)
+Added Component: Designator=VD1(SMD4_SFH6186)
+Added Component: Designator=VD2(SMD4_SFH6186)
+Added Component: Designator=VD3(SOT-23)
+Added Component: Designator=VD4(SOT-23)
+Added Component: Designator=VD5(SMD4_SFH6186)
+Added Component: Designator=VD6(SMD4_SFH6186)
+Added Component: Designator=VD7(SMD4_SFH6186)
+Added Component: Designator=VD8(SMD4_SFH6186)
+Added Component: Designator=VD9(SMD4_SFH6186)
+Added Component: Designator=VD10(SMD4_SFH6186)
+Added Component: Designator=VD11(SMD4_SFH6186)
+Added Component: Designator=VD12(SMD4_SFH6186)
+Added Component: Designator=X1(BH-20 (DS1013-20S) (IDC-20MS))
+Added Component: Designator=б1(RC0805)
+Added Component: Designator=б2(RC0805)
+Added Component: Designator=б3(RC0805)
+Added Component: Designator=б4(RC0805)
+Added Component: Designator=б5(RC0805)
+Added Component: Designator=б6(RC0805)
+Added Pin To Net: NetName=+4.7Т Pin=D3-12
+Added Pin To Net: NetName=+4.7Т Pin=R12-2
+Added Pin To Net: NetName=+4.7Т Pin=VD5-4
+Added Pin To Net: NetName=+4.7Т Pin=VD6-4
+Added Pin To Net: NetName=+4.7Т Pin=VD7-4
+Added Pin To Net: NetName=+4.7Т Pin=VD8-4
+Added Pin To Net: NetName=+4.7Т Pin=VD9-4
+Added Pin To Net: NetName=+4.7Т Pin=VD10-4
+Added Pin To Net: NetName=+4.7Т Pin=VD11-4
+Added Pin To Net: NetName=+4.7Т Pin=VD12-4
+Added Pin To Net: NetName=+4.7Т Pin=VD4-3
+Added Net: Name=+4.7Т
+Added Pin To Net: NetName=+15Т_in Pin=D3-13
+Added Pin To Net: NetName=+15Т_in Pin=K1-21
+Added Pin To Net: NetName=+15Т_in Pin=R12-1
+Added Net: Name=+15Т_in
+Added Pin To Net: NetName=+15Т Pin=D2-6
+Added Pin To Net: NetName=+15Т Pin=K1-22
+Added Pin To Net: NetName=+15Т Pin=K1-С
+Added Pin To Net: NetName=+15Т Pin=K1-У
+Added Net: Name=+15Т
+Added Pin To Net: NetName=-4.7Т Pin=R11-2
+Added Pin To Net: NetName=-4.7Т Pin=VD3-1
+Added Net: Name=-4.7Т
+Added Pin To Net: NetName=-15Т_in Pin=D3-4
+Added Pin To Net: NetName=-15Т_in Pin=K1-11
+Added Pin To Net: NetName=-15Т_in Pin=R11-1
+Added Net: Name=-15Т_in
+Added Pin To Net: NetName=-15Т Pin=D2-8
+Added Pin To Net: NetName=-15Т Pin=K1-12
+Added Net: Name=-15Т
+Added Pin To Net: NetName=3.3Т Pin=D1-11
+Added Pin To Net: NetName=3.3Т Pin=D1-19
+Added Pin To Net: NetName=3.3Т Pin=D1-21
+Added Pin To Net: NetName=3.3Т Pin=D1-22
+Added Pin To Net: NetName=3.3Т Pin=D1-28
+Added Pin To Net: NetName=3.3Т Pin=D1-50
+Added Pin To Net: NetName=3.3Т Pin=D1-75
+Added Pin To Net: NetName=3.3Т Pin=D1-100
+Added Pin To Net: NetName=3.3Т Pin=R3-1
+Added Pin To Net: NetName=3.3Т Pin=R4-2
+Added Pin To Net: NetName=3.3Т Pin=R5-2
+Added Pin To Net: NetName=3.3Т Pin=R7-2
+Added Pin To Net: NetName=3.3Т Pin=X1-1
+Added Pin To Net: NetName=3.3Т Pin=X1-2
+Added Pin To Net: NetName=3.3Т Pin=б5-1
+Added Pin To Net: NetName=3.3Т Pin=б6-1
+Added Net: Name=3.3Т
+Added Pin To Net: NetName=ADG_IN1 Pin=R14-2
+Added Pin To Net: NetName=ADG_IN1 Pin=VD5-3
+Added Net: Name=ADG_IN1
+Added Pin To Net: NetName=ADG_IN2 Pin=R18-2
+Added Pin To Net: NetName=ADG_IN2 Pin=VD7-3
+Added Net: Name=ADG_IN2
+Added Pin To Net: NetName=ADG_IN3 Pin=R22-2
+Added Pin To Net: NetName=ADG_IN3 Pin=VD9-3
+Added Net: Name=ADG_IN3
+Added Pin To Net: NetName=ADG_IN4 Pin=R26-2
+Added Pin To Net: NetName=ADG_IN4 Pin=VD11-3
+Added Net: Name=ADG_IN4
+Added Pin To Net: NetName=ADG_S1 Pin=R16-2
+Added Pin To Net: NetName=ADG_S1 Pin=VD6-3
+Added Net: Name=ADG_S1
+Added Pin To Net: NetName=ADG_S2 Pin=R20-2
+Added Pin To Net: NetName=ADG_S2 Pin=VD8-3
+Added Net: Name=ADG_S2
+Added Pin To Net: NetName=ADG_S3 Pin=R24-2
+Added Pin To Net: NetName=ADG_S3 Pin=VD10-3
+Added Net: Name=ADG_S3
+Added Pin To Net: NetName=ADG_S4 Pin=R28-2
+Added Pin To Net: NetName=ADG_S4 Pin=VD12-3
+Added Net: Name=ADG_S4
+Added Pin To Net: NetName=GND Pin=D1-10
+Added Pin To Net: NetName=GND Pin=D1-20
+Added Pin To Net: NetName=GND Pin=D1-27
+Added Pin To Net: NetName=GND Pin=D1-74
+Added Pin To Net: NetName=GND Pin=D1-99
+Added Pin To Net: NetName=GND Pin=D2-7
+Added Pin To Net: NetName=GND Pin=R2-1
+Added Pin To Net: NetName=GND Pin=R6-2
+Added Pin To Net: NetName=GND Pin=R14-1
+Added Pin To Net: NetName=GND Pin=R16-1
+Added Pin To Net: NetName=GND Pin=R18-1
+Added Pin To Net: NetName=GND Pin=R20-1
+Added Pin To Net: NetName=GND Pin=R22-1
+Added Pin To Net: NetName=GND Pin=R24-1
+Added Pin To Net: NetName=GND Pin=R26-1
+Added Pin To Net: NetName=GND Pin=R28-1
+Added Pin To Net: NetName=GND Pin=VD1-2
+Added Pin To Net: NetName=GND Pin=VD1-3
+Added Pin To Net: NetName=GND Pin=VD2-2
+Added Pin To Net: NetName=GND Pin=VD2-3
+Added Pin To Net: NetName=GND Pin=VD5-2
+Added Pin To Net: NetName=GND Pin=VD6-2
+Added Pin To Net: NetName=GND Pin=VD7-2
+Added Pin To Net: NetName=GND Pin=VD8-2
+Added Pin To Net: NetName=GND Pin=VD9-2
+Added Pin To Net: NetName=GND Pin=VD10-2
+Added Pin To Net: NetName=GND Pin=VD11-2
+Added Pin To Net: NetName=GND Pin=VD12-2
+Added Pin To Net: NetName=GND Pin=X1-4
+Added Pin To Net: NetName=GND Pin=X1-6
+Added Pin To Net: NetName=GND Pin=X1-8
+Added Pin To Net: NetName=GND Pin=X1-10
+Added Pin To Net: NetName=GND Pin=X1-12
+Added Pin To Net: NetName=GND Pin=X1-14
+Added Pin To Net: NetName=GND Pin=X1-16
+Added Pin To Net: NetName=GND Pin=X1-18
+Added Pin To Net: NetName=GND Pin=X1-20
+Added Pin To Net: NetName=GND Pin=б1-1
+Added Pin To Net: NetName=GND Pin=б2-1
+Added Pin To Net: NetName=GND Pin=б3-1
+Added Pin To Net: NetName=GND Pin=б4-1
+Added Pin To Net: NetName=GND Pin=б5-2
+Added Pin To Net: NetName=GND Pin=б6-2
+Added Pin To Net: NetName=GND Pin=VD3-3
+Added Pin To Net: NetName=GND Pin=VD4-1
+Added Net: Name=GND
+Added Pin To Net: NetName=NetBQ1_1 Pin=BQ1-1
+Added Pin To Net: NetName=NetBQ1_1 Pin=D1-13
+Added Pin To Net: NetName=NetBQ1_1 Pin=R1-1
+Added Pin To Net: NetName=NetBQ1_1 Pin=б4-2
+Added Net: Name=NetBQ1_1
+Added Pin To Net: NetName=NetBQ1_2 Pin=BQ1-2
+Added Pin To Net: NetName=NetBQ1_2 Pin=D1-12
+Added Pin To Net: NetName=NetBQ1_2 Pin=R1-2
+Added Pin To Net: NetName=NetBQ1_2 Pin=б3-2
+Added Net: Name=NetBQ1_2
+Added Pin To Net: NetName=NetD1_37 Pin=D1-37
+Added Pin To Net: NetName=NetD1_37 Pin=R8-1
+Added Net: Name=NetD1_37
+Added Pin To Net: NetName=NetD1_49 Pin=D1-49
+Added Pin To Net: NetName=NetD1_49 Pin=б1-2
+Added Net: Name=NetD1_49
+Added Pin To Net: NetName=NetD1_73 Pin=D1-73
+Added Pin To Net: NetName=NetD1_73 Pin=б2-2
+Added Net: Name=NetD1_73
+Added Pin To Net: NetName=NetD1_94 Pin=D1-94
+Added Pin To Net: NetName=NetD1_94 Pin=R2-2
+Added Net: Name=NetD1_94
+Added Pin To Net: NetName=NetK1_Р Pin=K1-Р
+Added Pin To Net: NetName=NetK1_Р Pin=VD1-4
+Added Net: Name=NetK1_Р
+Added Pin To Net: NetName=NetK1_Т Pin=K1-Т
+Added Pin To Net: NetName=NetK1_Т Pin=VD2-4
+Added Net: Name=NetK1_Т
+Added Pin To Net: NetName=NetR9_2 Pin=R9-2
+Added Pin To Net: NetName=NetR9_2 Pin=VD1-1
+Added Net: Name=NetR9_2
+Added Pin To Net: NetName=NetR10_2 Pin=R10-2
+Added Pin To Net: NetName=NetR10_2 Pin=VD2-1
+Added Net: Name=NetR10_2
+Added Pin To Net: NetName=NetR13_2 Pin=R13-2
+Added Pin To Net: NetName=NetR13_2 Pin=VD5-1
+Added Net: Name=NetR13_2
+Added Pin To Net: NetName=NetR15_2 Pin=R15-2
+Added Pin To Net: NetName=NetR15_2 Pin=VD6-1
+Added Net: Name=NetR15_2
+Added Pin To Net: NetName=NetR17_2 Pin=R17-2
+Added Pin To Net: NetName=NetR17_2 Pin=VD7-1
+Added Net: Name=NetR17_2
+Added Pin To Net: NetName=NetR19_2 Pin=R19-2
+Added Pin To Net: NetName=NetR19_2 Pin=VD8-1
+Added Net: Name=NetR19_2
+Added Pin To Net: NetName=NetR21_2 Pin=R21-2
+Added Pin To Net: NetName=NetR21_2 Pin=VD9-1
+Added Net: Name=NetR21_2
+Added Pin To Net: NetName=NetR23_2 Pin=R23-2
+Added Pin To Net: NetName=NetR23_2 Pin=VD10-1
+Added Net: Name=NetR23_2
+Added Pin To Net: NetName=NetR25_2 Pin=R25-2
+Added Pin To Net: NetName=NetR25_2 Pin=VD11-1
+Added Net: Name=NetR25_2
+Added Pin To Net: NetName=NetR27_2 Pin=R27-2
+Added Pin To Net: NetName=NetR27_2 Pin=VD12-1
+Added Net: Name=NetR27_2
+Added Pin To Net: NetName=PA2 RELE_ON Pin=D1-25
+Added Pin To Net: NetName=PA2 RELE_ON Pin=R9-1
+Added Net: Name=PA2 RELE_ON
+Added Pin To Net: NetName=PA3 RELE_OFF Pin=D1-26
+Added Pin To Net: NetName=PA3 RELE_OFF Pin=R10-1
+Added Net: Name=PA3 RELE_OFF
+Added Pin To Net: NetName=PC2_ADG_IN4 Pin=D1-17
+Added Pin To Net: NetName=PC2_ADG_IN4 Pin=R25-1
+Added Net: Name=PC2_ADG_IN4
+Added Pin To Net: NetName=PC3_ADG_S4 Pin=D1-18
+Added Pin To Net: NetName=PC3_ADG_S4 Pin=R27-1
+Added Net: Name=PC3_ADG_S4
+Added Pin To Net: NetName=PC13_ADG_S3 Pin=D1-7
+Added Pin To Net: NetName=PC13_ADG_S3 Pin=R23-1
+Added Net: Name=PC13_ADG_S3
+Added Pin To Net: NetName=PE2_ADG_IN1 Pin=D1-1
+Added Pin To Net: NetName=PE2_ADG_IN1 Pin=R13-1
+Added Net: Name=PE2_ADG_IN1
+Added Pin To Net: NetName=PE3_ADG_S1 Pin=D1-2
+Added Pin To Net: NetName=PE3_ADG_S1 Pin=R15-1
+Added Net: Name=PE3_ADG_S1
+Added Pin To Net: NetName=PE4_ADG_IN2 Pin=D1-3
+Added Pin To Net: NetName=PE4_ADG_IN2 Pin=R17-1
+Added Net: Name=PE4_ADG_IN2
+Added Pin To Net: NetName=PE5_ADG_S2 Pin=D1-4
+Added Pin To Net: NetName=PE5_ADG_S2 Pin=R19-1
+Added Net: Name=PE5_ADG_S2
+Added Pin To Net: NetName=PE6_ADG_IN3 Pin=D1-5
+Added Pin To Net: NetName=PE6_ADG_IN3 Pin=D3-3
+Added Pin To Net: NetName=PE6_ADG_IN3 Pin=R21-1
+Added Net: Name=PE6_ADG_IN3
+Added Pin To Net: NetName=RST Pin=D1-14
+Added Pin To Net: NetName=RST Pin=X1-15
+Added Net: Name=RST
+Added Pin To Net: NetName=TCK Pin=D1-76
+Added Pin To Net: NetName=TCK Pin=R6-1
+Added Pin To Net: NetName=TCK Pin=X1-9
+Added Net: Name=TCK
+Added Pin To Net: NetName=TDI Pin=D1-77
+Added Pin To Net: NetName=TDI Pin=R4-1
+Added Pin To Net: NetName=TDI Pin=X1-5
+Added Net: Name=TDI
+Added Pin To Net: NetName=TDO Pin=D1-89
+Added Pin To Net: NetName=TDO Pin=R7-1
+Added Pin To Net: NetName=TDO Pin=X1-13
+Added Net: Name=TDO
+Added Pin To Net: NetName=TMS Pin=D1-72
+Added Pin To Net: NetName=TMS Pin=R5-1
+Added Pin To Net: NetName=TMS Pin=X1-7
+Added Net: Name=TMS
+Added Pin To Net: NetName=TRST Pin=D1-90
+Added Pin To Net: NetName=TRST Pin=R3-2
+Added Pin To Net: NetName=TRST Pin=X1-3
+Added Net: Name=TRST
+Added Class: Name=Tester_ver1_н3 ышёђ1
